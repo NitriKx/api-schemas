@@ -5494,6 +5494,10 @@ components:
           type: string
           description: The name of the created folder.
           example: food
+        external_id:
+            type: string
+            description: The unique identifier for the folder.
+            example: cefebc228a8918a0699831fac0a7c10038
     delete_folder_response:
       type: object
       properties:
